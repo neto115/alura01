@@ -1,0 +1,48 @@
+/* Estilização da seção de segurança */
+#seguranca-digital {
+    background-color: #f9f9f9;
+    border-left: 5px solid #ff4d4d; /* Barra vermelha para indicar alerta */
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+}
+
+#seguranca-digital h2 {
+    color: #333;
+    margin-top: 0;
+    font-size: 1.5rem;
+}
+
+#seguranca-digital p {
+    color: #666;
+    font-size: 1rem;
+    line-index: 1.5;
+}
+
+/* Estilização da lista de alertas */
+#seguranca-digital ul {
+    list-style-type: none; /* Remove as bolinhas padrão */
+    padding-left: 0;
+}
+
+#seguranca-digital li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 12px;
+    color: #444;
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+/* Adiciona um ícone de aviso customizado antes de cada item */
+#seguranca-digital li::before {
+    content: "⚠️";
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+#seguranca-digital strong {
+    color: #d93838; /* Destaca o termo importante em vermelho escuro */
+}
