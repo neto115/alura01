@@ -1,48 +1,90 @@
-/* Estilização da seção de segurança */
-#seguranca-digital {
-    background-color: #f9f9f9;
-    border-left: 5px solid #ff4d4d; /* Barra vermelha para indicar alerta */
-    padding: 20px;
-    margin: 20px 0;
-    border-radius: 4px;
-    font-family: Arial, sans-serif;
+/* Variáveis para facilitar a mudança de cores */
+:root {
+    --cor-perigo: #ff3b30;
+    --cor-fundo-card: #ffffff;
+    --cor-fundo-pagina: #f4f6f9;
+    --cor-texto-principal: #1c1c1e;
+    --cor-texto-secundario: #8e8e93;
+    --sombra-suave: 0 10px 30px rgba(0, 0, 0, 0.08);
+    --transicao-suave: all 0.3s ease;
 }
 
-#seguranca-digital h2 {
-    color: #333;
-    margin-top: 0;
-    font-size: 1.5rem;
+/* Container Principal */
+.card-alerta {
+    background: var(--cor-fundo-card);
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: var(--sombra-suave);
+    max-width: 900px;
+    margin: 40px auto;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    border-top: 6px solid var(--cor-perigo);
 }
 
-#seguranca-digital p {
-    color: #666;
-    font-size: 1rem;
-    line-index: 1.5;
+/* Cabeçalho */
+.card-alerta-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
 }
 
-/* Estilização da lista de alertas */
-#seguranca-digital ul {
-    list-style-type: none; /* Remove as bolinhas padrão */
-    padding-left: 0;
+.icone-alerta {
+    font-size: 2rem;
 }
 
-#seguranca-digital li {
-    position: relative;
-    padding-left: 25px;
-    margin-bottom: 12px;
-    color: #444;
-    font-size: 1rem;
-    line-height: 1.4;
+.card-alerta h2 {
+    color: var(--cor-texto-principal);
+    font-size: 1.6rem;
+    margin: 0;
+    font-weight: 700;
 }
 
-/* Adiciona um ícone de aviso customizado antes de cada item */
-#seguranca-digital li::before {
-    content: "⚠️";
-    position: absolute;
-    left: 0;
-    top: 0;
+.card-alerta-sub {
+    color: var(--cor-texto-secundario);
+    font-size: 1.05rem;
+    margin-bottom: 30px;
 }
 
-#seguranca-digital strong {
-    color: #d93838; /* Destaca o termo importante em vermelho escuro */
+/* Grid de Sinais de Alerta */
+.grid-alertas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Cards Individuais de Alerta */
+.item-alerta {
+    background: var(--cor-fundo-pagina);
+    padding: 25px;
+    border-radius: 12px;
+    transition: var(--transicao-suave);
+    border: 1px solid rgba(0, 0, 0, 0.02);
+}
+
+/* Efeito de hover (passar o mouse) */
+.item-alerta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(255, 59, 48, 0.1);
+    border-color: rgba(255, 59, 48, 0.2);
+}
+
+.emoji-sinal {
+    font-size: 1.8rem;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.item-alerta h3 {
+    color: var(--cor-texto-principal);
+    font-size: 1.2rem;
+    margin: 0 0 10px 0;
+    font-weight: 600;
+}
+
+.item-alerta p {
+    color: #48484a;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin: 0;
 }
